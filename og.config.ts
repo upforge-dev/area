@@ -1,4 +1,4 @@
-import { defineOgCard } from '@sonordev/site-kit/og'
+import { defineOgCard } from '@sonordev/site-kit/seo/og'
 
 /**
  * Share cards, rendered at build time by `sonor-setup og`.
